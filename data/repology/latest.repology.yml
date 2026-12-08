@@ -1,3 +1,25 @@
+- repo: nix_stable_25_05
+  srcname: k2tf
+  visiblename: k2tf
+  version: 0.7.0
+  origversion: null
+  status: outdated
+  summary: Kubernetes YAML to Terraform HCL converter
+  maintainers:
+    - flokli@flokli.de
+  licenses:
+    - MPL-2.0
+- repo: nix_stable_25_11
+  srcname: k2tf
+  visiblename: k2tf
+  version: 0.7.0
+  origversion: null
+  status: outdated
+  summary: Kubernetes YAML to Terraform HCL converter
+  maintainers:
+    - flokli@flokli.de
+  licenses:
+    - MPL-2.0
 - repo: aur
   srcname: k2tf
   binname: k2tf
@@ -73,29 +95,18 @@
     - flokli@flokli.de
   licenses:
     - MPL-2.0
-- repo: nix_stable_25_05
-  srcname: k2tf
-  visiblename: k2tf
-  version: 0.7.0
-  origversion: null
-  status: outdated
-  summary: Kubernetes YAML to Terraform HCL converter
-  maintainers:
-    - flokli@flokli.de
-  licenses:
-    - MPL-2.0
-- repo: nix_stable_25_11
-  srcname: k2tf
-  visiblename: k2tf
-  version: 0.7.0
-  origversion: null
-  status: outdated
-  summary: Kubernetes YAML to Terraform HCL converter
-  maintainers:
-    - flokli@flokli.de
-  licenses:
-    - MPL-2.0
 - repo: nix_stable_26_05
+  srcname: k2tf
+  visiblename: k2tf
+  version: 0.8.0
+  origversion: null
+  status: newest
+  summary: Kubernetes YAML to Terraform HCL converter
+  maintainers:
+    - flokli@flokli.de
+  licenses:
+    - MPL-2.0
+- repo: nix_stable_26_11
   srcname: k2tf
   visiblename: k2tf
   version: 0.8.0
